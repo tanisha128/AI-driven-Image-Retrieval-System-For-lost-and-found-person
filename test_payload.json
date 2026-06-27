@@ -1,0 +1,43 @@
+{
+  "sighting_id": "TEST-SIGHTING-001",
+  "candidates": [
+    {
+      "person_id": "p1",
+      "face_similarity": 0.90,
+      "age": 25,
+      "gender": "male",
+      "lat": 19.07,
+      "lng": 72.87
+    },
+    {
+      "person_id": "p1",
+      "face_similarity": 0.85,
+      "age": 25,
+      "gender": "male",
+      "lat": 19.07,
+      "lng": 72.87
+    },
+    {
+      "person_id": "p2",
+      "face_similarity": 0.70,
+      "age": 40,
+      "gender": "female",
+      "lat": 28.61,
+      "lng": 77.20
+    },
+    {
+      "person_id": "p3",
+      "face_similarity": 0.55,
+      "age": 30,
+      "gender": "male",
+      "lat": 19.20,
+      "lng": 72.90
+    }
+  ],
+  "input_metadata": {
+    "age": 26,
+    "gender": "male",
+    "lat": 19.08,
+    "lng": 72.88
+  }
+}

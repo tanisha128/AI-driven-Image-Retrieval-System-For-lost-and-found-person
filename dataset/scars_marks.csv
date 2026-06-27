@@ -1,0 +1,203 @@
+mark_id,person_id,mark_type,body_location,description,detection_confidence
+1,2,mole,neck,Small mole on neck,0.74
+2,2,tattoo,back,Tribal design on back,0.88
+3,3,tattoo,right arm,Small tattoo on right arm,0.57
+4,14,scar,back,Small scar on back,0.75
+5,17,birthmark,left arm,Light birthmark on left arm,0.95
+6,20,tattoo,left arm,Small tattoo on left arm,0.85
+7,24,mole,left leg,Dark mole on left leg,0.82
+8,24,birthmark,left arm,Brown birthmark on left arm,0.79
+9,36,birthmark,left arm,Brown birthmark on left arm,0.96
+10,36,tattoo,left leg,Small tattoo on left leg,0.68
+11,38,birthmark,face,Port-wine mark on face,0.66
+12,38,scar,face,Burn scar on face,0.68
+13,46,mole,neck,Small mole on neck,0.83
+14,48,birthmark,face,Brown birthmark on face,0.79
+15,48,scar,back,Burn scar on back,0.76
+16,55,tattoo,neck,Tribal design on neck,0.71
+17,58,tattoo,right arm,Name tattoo on right arm,0.64
+18,58,tattoo,back,Small tattoo on back,0.89
+19,59,scar,right arm,Small scar on right arm,0.7
+20,61,birthmark,neck,Port-wine mark on neck,0.6
+21,66,tattoo,left leg,Tribal design on left leg,0.64
+22,73,scar,neck,Small scar on neck,0.74
+23,73,scar,chest,Healed cut scar on chest,0.79
+24,76,scar,right arm,Burn scar on right arm,0.76
+25,79,tattoo,face,Name tattoo on face,0.75
+26,79,tattoo,left arm,Tribal design on left arm,0.59
+27,81,mole,face,Cluster of moles on face,0.91
+28,84,scar,left leg,Healed cut scar on left leg,0.92
+29,84,tattoo,back,Tribal design on back,0.61
+30,87,mole,back,Dark mole on back,0.85
+31,88,mole,left arm,Small mole on left arm,0.57
+32,89,birthmark,left leg,Brown birthmark on left leg,0.87
+33,90,tattoo,neck,Name tattoo on neck,0.88
+34,91,birthmark,right arm,Port-wine mark on right arm,0.83
+35,93,mole,chest,Cluster of moles on chest,0.62
+36,94,scar,face,Healed cut scar on face,0.77
+37,94,birthmark,face,Brown birthmark on face,0.87
+38,100,mole,left leg,Small mole on left leg,0.65
+39,101,birthmark,right arm,Brown birthmark on right arm,0.61
+40,101,scar,neck,Small scar on neck,0.93
+41,103,mole,neck,Cluster of moles on neck,0.6
+42,113,birthmark,right arm,Brown birthmark on right arm,0.8
+43,114,birthmark,face,Brown birthmark on face,0.72
+44,115,birthmark,face,Light birthmark on face,0.78
+45,115,mole,chest,Dark mole on chest,0.63
+46,122,mole,chest,Small mole on chest,0.85
+47,127,scar,right arm,Healed cut scar on right arm,0.92
+48,127,tattoo,left arm,Tribal design on left arm,0.88
+49,129,mole,chest,Small mole on chest,0.79
+50,130,tattoo,left arm,Tribal design on left arm,0.71
+51,132,birthmark,right arm,Light birthmark on right arm,0.86
+52,132,mole,neck,Cluster of moles on neck,0.78
+53,135,mole,left leg,Dark mole on left leg,0.72
+54,136,scar,face,Healed cut scar on face,0.63
+55,136,tattoo,chest,Name tattoo on chest,0.96
+56,140,scar,right arm,Burn scar on right arm,0.97
+57,143,tattoo,chest,Tribal design on chest,0.93
+58,143,birthmark,neck,Port-wine mark on neck,0.77
+59,144,scar,chest,Small scar on chest,0.63
+60,145,birthmark,right arm,Port-wine mark on right arm,0.8
+61,145,tattoo,neck,Small tattoo on neck,0.78
+62,150,scar,back,Burn scar on back,0.83
+63,154,birthmark,left leg,Light birthmark on left leg,0.79
+64,155,scar,right arm,Healed cut scar on right arm,0.56
+65,159,tattoo,left leg,Tribal design on left leg,0.68
+66,163,birthmark,face,Port-wine mark on face,0.71
+67,164,birthmark,face,Light birthmark on face,0.86
+68,168,tattoo,left leg,Name tattoo on left leg,0.57
+69,170,scar,left arm,Burn scar on left arm,0.61
+70,170,mole,face,Small mole on face,0.88
+71,171,scar,left leg,Small scar on left leg,0.94
+72,175,mole,left arm,Dark mole on left arm,0.71
+73,176,mole,right arm,Dark mole on right arm,0.68
+74,183,tattoo,left leg,Small tattoo on left leg,0.65
+75,184,scar,neck,Burn scar on neck,0.86
+76,184,mole,neck,Small mole on neck,0.69
+77,185,tattoo,neck,Tribal design on neck,0.69
+78,190,mole,right arm,Small mole on right arm,0.87
+79,191,birthmark,back,Port-wine mark on back,0.74
+80,191,tattoo,left arm,Small tattoo on left arm,0.61
+81,195,birthmark,back,Light birthmark on back,0.81
+82,198,scar,right arm,Healed cut scar on right arm,0.95
+83,198,mole,right arm,Small mole on right arm,0.6
+84,202,scar,right arm,Small scar on right arm,0.89
+85,204,birthmark,left arm,Brown birthmark on left arm,0.78
+86,207,birthmark,left leg,Port-wine mark on left leg,0.69
+87,208,tattoo,neck,Tribal design on neck,0.74
+88,212,mole,left arm,Dark mole on left arm,0.95
+89,212,scar,right arm,Burn scar on right arm,0.73
+90,221,birthmark,chest,Port-wine mark on chest,0.95
+91,225,scar,left arm,Healed cut scar on left arm,0.73
+92,227,scar,back,Small scar on back,0.69
+93,230,scar,neck,Small scar on neck,0.68
+94,233,birthmark,chest,Port-wine mark on chest,0.56
+95,235,birthmark,back,Light birthmark on back,0.91
+96,238,mole,face,Dark mole on face,0.69
+97,241,tattoo,chest,Small tattoo on chest,0.65
+98,243,tattoo,chest,Small tattoo on chest,0.82
+99,245,birthmark,back,Brown birthmark on back,0.55
+100,249,tattoo,left leg,Tribal design on left leg,0.85
+101,253,tattoo,back,Small tattoo on back,0.76
+102,253,scar,right arm,Burn scar on right arm,0.73
+103,255,mole,neck,Cluster of moles on neck,0.77
+104,256,tattoo,left leg,Small tattoo on left leg,0.8
+105,256,tattoo,left arm,Tribal design on left arm,0.85
+106,259,tattoo,back,Small tattoo on back,0.88
+107,260,scar,chest,Burn scar on chest,0.83
+108,261,scar,chest,Healed cut scar on chest,0.7
+109,261,mole,neck,Cluster of moles on neck,0.6
+110,262,tattoo,left arm,Tribal design on left arm,0.72
+111,262,birthmark,face,Light birthmark on face,0.84
+112,268,birthmark,left arm,Light birthmark on left arm,0.74
+113,272,tattoo,neck,Small tattoo on neck,0.85
+114,272,scar,chest,Healed cut scar on chest,0.57
+115,276,mole,left leg,Small mole on left leg,0.94
+116,281,birthmark,chest,Brown birthmark on chest,0.93
+117,281,mole,chest,Cluster of moles on chest,0.78
+118,282,mole,back,Small mole on back,0.6
+119,288,scar,left leg,Small scar on left leg,0.64
+120,288,tattoo,chest,Name tattoo on chest,0.73
+121,296,birthmark,face,Light birthmark on face,0.6
+122,297,mole,neck,Dark mole on neck,0.55
+123,300,birthmark,left leg,Brown birthmark on left leg,0.7
+124,301,tattoo,chest,Name tattoo on chest,0.61
+125,301,tattoo,right arm,Name tattoo on right arm,0.95
+126,302,mole,neck,Small mole on neck,0.94
+127,305,tattoo,face,Name tattoo on face,0.85
+128,312,birthmark,face,Port-wine mark on face,0.89
+129,312,scar,neck,Small scar on neck,0.66
+130,317,birthmark,left arm,Brown birthmark on left arm,0.66
+131,318,scar,right arm,Burn scar on right arm,0.94
+132,319,birthmark,face,Port-wine mark on face,0.72
+133,319,tattoo,back,Small tattoo on back,0.86
+134,324,tattoo,left leg,Name tattoo on left leg,0.94
+135,328,birthmark,back,Brown birthmark on back,0.69
+136,332,mole,neck,Cluster of moles on neck,0.59
+137,333,tattoo,chest,Tribal design on chest,0.7
+138,335,birthmark,face,Light birthmark on face,0.88
+139,342,scar,back,Healed cut scar on back,0.63
+140,343,mole,face,Cluster of moles on face,0.86
+141,343,mole,neck,Dark mole on neck,0.91
+142,345,birthmark,face,Light birthmark on face,0.84
+143,348,tattoo,face,Small tattoo on face,0.91
+144,355,tattoo,back,Tribal design on back,0.69
+145,364,mole,back,Cluster of moles on back,0.78
+146,364,tattoo,left arm,Small tattoo on left arm,0.74
+147,369,birthmark,back,Port-wine mark on back,0.57
+148,375,tattoo,chest,Name tattoo on chest,0.81
+149,380,mole,neck,Cluster of moles on neck,0.61
+150,380,tattoo,back,Name tattoo on back,0.84
+151,389,mole,back,Dark mole on back,0.84
+152,394,birthmark,back,Brown birthmark on back,0.81
+153,395,tattoo,left arm,Small tattoo on left arm,0.61
+154,396,tattoo,neck,Name tattoo on neck,0.79
+155,397,mole,face,Cluster of moles on face,0.72
+156,400,birthmark,neck,Brown birthmark on neck,0.69
+157,400,tattoo,left arm,Name tattoo on left arm,0.63
+158,402,mole,neck,Small mole on neck,0.94
+159,404,mole,left leg,Small mole on left leg,0.85
+160,404,mole,neck,Dark mole on neck,0.76
+161,405,birthmark,back,Brown birthmark on back,0.63
+162,406,birthmark,neck,Port-wine mark on neck,0.91
+163,406,scar,left arm,Healed cut scar on left arm,0.94
+164,410,birthmark,back,Light birthmark on back,0.68
+165,413,tattoo,back,Small tattoo on back,0.72
+166,413,scar,face,Burn scar on face,0.82
+167,414,birthmark,chest,Light birthmark on chest,0.79
+168,421,tattoo,left leg,Tribal design on left leg,0.83
+169,424,mole,neck,Cluster of moles on neck,0.58
+170,424,scar,right arm,Healed cut scar on right arm,0.81
+171,428,tattoo,left leg,Tribal design on left leg,0.71
+172,431,birthmark,neck,Light birthmark on neck,0.61
+173,435,tattoo,back,Name tattoo on back,0.6
+174,436,scar,left leg,Healed cut scar on left leg,0.94
+175,438,birthmark,right arm,Port-wine mark on right arm,0.82
+176,439,scar,left leg,Healed cut scar on left leg,0.66
+177,440,birthmark,left leg,Light birthmark on left leg,0.6
+178,443,mole,neck,Cluster of moles on neck,0.96
+179,446,scar,left arm,Healed cut scar on left arm,0.8
+180,447,tattoo,chest,Small tattoo on chest,0.8
+181,447,mole,left arm,Dark mole on left arm,0.67
+182,450,birthmark,back,Brown birthmark on back,0.81
+183,452,scar,left leg,Healed cut scar on left leg,0.67
+184,452,birthmark,face,Light birthmark on face,0.81
+185,457,birthmark,chest,Brown birthmark on chest,0.8
+186,457,birthmark,face,Brown birthmark on face,0.86
+187,458,scar,neck,Burn scar on neck,0.72
+188,459,scar,left arm,Healed cut scar on left arm,0.83
+189,461,tattoo,chest,Name tattoo on chest,0.58
+190,461,mole,left leg,Dark mole on left leg,0.77
+191,462,tattoo,right arm,Tribal design on right arm,0.65
+192,462,scar,left leg,Healed cut scar on left leg,0.86
+193,463,birthmark,back,Port-wine mark on back,0.9
+194,466,mole,neck,Cluster of moles on neck,0.69
+195,466,mole,neck,Cluster of moles on neck,0.83
+196,483,scar,back,Small scar on back,0.87
+197,484,tattoo,left arm,Small tattoo on left arm,0.77
+198,488,birthmark,left arm,Brown birthmark on left arm,0.6
+199,488,scar,neck,Small scar on neck,0.93
+200,497,birthmark,face,Light birthmark on face,0.83
+201,497,birthmark,neck,Port-wine mark on neck,0.67
+202,498,tattoo,neck,Name tattoo on neck,0.84

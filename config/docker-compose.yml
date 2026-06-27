@@ -1,0 +1,96 @@
+services:
+
+  # ──────────────────────────────────────────────
+  # PostgreSQL + PostGIS
+  # ──────────────────────────────────────────────
+  postgres:
+    container_name: hope-postgres
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: hope_in_pixels
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ${DOCKER_VOLUME_DIRECTORY:-..}/volumes/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - app
+
+  # ──────────────────────────────────────────────
+  # FastAPI Backend
+  # ──────────────────────────────────────────────
+  backend:
+    container_name: hope-backend
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@postgres:5432/hope_in_pixels
+      CHROMA_PERSIST_DIR: /app/volumes/chroma
+      CORS_ORIGINS: "*"
+      LOG_LEVEL: INFO
+      APP_ENV: production
+    volumes:
+      - ${DOCKER_VOLUME_DIRECTORY:-..}/volumes/chroma:/app/volumes/chroma
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    networks:
+      - app
+
+  # ──────────────────────────────────────────────
+  # Frontend (React + Vite)
+  # ──────────────────────────────────────────────
+  frontend:
+    container_name: hope-frontend
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ""  # Empty = use relative URLs, nginx will proxy to backend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks:
+      - app
+
+  # ──────────────────────────────────────────────
+  # Nginx Reverse Proxy
+  # ──────────────────────────────────────────────
+  nginx:
+    container_name: hope-nginx
+    image: nginx:1.25-alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ../nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - backend
+      - frontend
+    networks:
+      - app
+
+networks:
+  app:
+    name: hope_in_pixels
